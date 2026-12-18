@@ -1,0 +1,7 @@
+data/hf/
+data/cvc/
+data/cache/
+data/demo_examples/
+results/log_*.txt
+__pycache__/
+.pytest_cache/

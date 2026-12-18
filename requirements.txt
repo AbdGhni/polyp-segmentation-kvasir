@@ -1,0 +1,11 @@
+torch>=2.2
+segmentation-models-pytorch>=0.3
+huggingface_hub
+pandas
+pyarrow
+numpy
+scipy
+pillow
+matplotlib
+gradio>=4.0
+pytest>=8.0
