@@ -1,0 +1,18 @@
+{
+  "kvasir_test": {
+    "n": 120,
+    "failures_dice_below_0.5": 7,
+    "complete_misses_dice_below_0.05": 0,
+    "gt_polyp_area_pct_median_all": 11.661783854166666
+  },
+  "cvc_clinicdb": {
+    "n": 612,
+    "failures_dice_below_0.5": 72,
+    "complete_misses_dice_below_0.05": 28,
+    "gt_polyp_area_pct_median_all": 6.827799479166667,
+    "complete_misses_with_empty_prediction": 22,
+    "gt_polyp_area_pct_median_misses": 2.5322808159722223,
+    "complete_misses_with_uncertainty_below_median": 18,
+    "complete_misses_flagged_by_top10pct_uncertainty": 7
+  }
+}

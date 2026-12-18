@@ -1,0 +1,32 @@
+{
+  "n_frames": 612,
+  "n_sequences": 29,
+  "dice_mean": 0.8004597218960973,
+  "dice_ci95_sequence_bootstrap": [
+    0.7382008370572977,
+    0.8527358915751827
+  ],
+  "iou_ci95_sequence_bootstrap": [
+    0.6509789467321259,
+    0.7830532315758109
+  ],
+  "failure_rate": 0.11764705882352941,
+  "failure_rate_ci95_sequence_bootstrap": [
+    0.06656340616153043,
+    0.1875053327645051
+  ],
+  "dice_mean_over_sequences": 0.7691996327193619,
+  "dice_per_sequence_min": 0.08560552019631879,
+  "dice_per_sequence_max": 0.9698162972136803,
+  "sequences_with_mean_dice_below_0.5": 3,
+  "largest_share_of_failures_in_one_sequence": [
+    1,
+    16,
+    72
+  ],
+  "kvasir_failure_rate": 0.058333333333333334,
+  "kvasir_failure_rate_ci95_wilson": [
+    0.028541010000220288,
+    0.11552592033630114
+  ]
+}
