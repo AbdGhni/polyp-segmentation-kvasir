@@ -1,0 +1,80 @@
+[
+ {
+  "set": "kvasir_test",
+  "percentile": 5,
+  "index": 75,
+  "dice": 0.4584,
+  "dice_recomputed": 0.4584,
+  "uncertainty": 0.020003,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.0402,
+  "polyp_share": 0.4426,
+  "pred_share": 0.1345,
+  "file": "kvasir_test_p05"
+ },
+ {
+  "set": "kvasir_test",
+  "percentile": 50,
+  "index": 48,
+  "dice": 0.9346,
+  "dice_recomputed": 0.9347,
+  "uncertainty": 0.040715,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.0402,
+  "polyp_share": 0.2471,
+  "pred_share": 0.2727,
+  "file": "kvasir_test_p50"
+ },
+ {
+  "set": "kvasir_test",
+  "percentile": 95,
+  "index": 114,
+  "dice": 0.9796,
+  "dice_recomputed": 0.9794,
+  "uncertainty": 0.030507,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.0402,
+  "polyp_share": 0.0716,
+  "pred_share": 0.0734,
+  "file": "kvasir_test_p95"
+ },
+ {
+  "set": "cvc_clinicdb",
+  "percentile": 5,
+  "index": 24,
+  "dice": 0.0786,
+  "dice_recomputed": 0.0786,
+  "uncertainty": 0.123592,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.04582,
+  "polyp_share": 0.4591,
+  "pred_share": 0.0189,
+  "file": "cvc_clinicdb_p05"
+ },
+ {
+  "set": "cvc_clinicdb",
+  "percentile": 50,
+  "index": 414,
+  "dice": 0.9089,
+  "dice_recomputed": 0.9091,
+  "uncertainty": 0.109574,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.04582,
+  "polyp_share": 0.1394,
+  "pred_share": 0.1396,
+  "file": "cvc_clinicdb_p50"
+ },
+ {
+  "set": "cvc_clinicdb",
+  "percentile": 95,
+  "index": 194,
+  "dice": 0.972,
+  "dice_recomputed": 0.972,
+  "uncertainty": 0.040146,
+  "flagged_10pct": false,
+  "uncertainty_median": 0.04582,
+  "polyp_share": 0.0393,
+  "pred_share": 0.0411,
+  "file": "cvc_clinicdb_p95"
+ }
+]

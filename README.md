@@ -76,7 +76,7 @@ Colab: `notebooks/polyp_segmentation_colab.ipynb` evaluates the included weights
 
 ## Licences and data
 
-Code: MIT (`LICENSE`). The MIT licence covers the code only. Both datasets are for research and educational use only, commercial use forbidden: Kvasir-SEG (cite Jha et al., 2020) and CVC-ClinicDB (cite Bernal et al., 2015; https://polyp.grand-challenge.org/CVCClinicDB/). The images are not redistributed, apart from the example figure and the demo screenshot, and the weights in `results/unet_resnet18_fp16.pt.part*`, trained on Kvasir-SEG, are under the same non-commercial, research and education terms. The encoder was initialised with ImageNet-pretrained weights.
+Code: MIT (`LICENSE`). The MIT licence covers the code only. Both datasets are for research and educational use only, commercial use forbidden: Kvasir-SEG (cite Jha et al., 2020) and CVC-ClinicDB (cite Bernal et al., 2015; https://polyp.grand-challenge.org/CVCClinicDB/). The images are not redistributed, apart from the example figure, the demo screenshot and six downsized test cases in `demo/cases/` (exported by `src/export_cases.py`, with on-screen exam dates hidden), and the weights in `results/unet_resnet18_fp16.pt.part*`, trained on Kvasir-SEG, are under the same non-commercial, research and education terms. The encoder was initialised with ImageNet-pretrained weights.
 
 ## Sources
 
